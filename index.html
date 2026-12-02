@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nuestro calendario de adviento</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Gloock&family=Nunito:wght@400;700&family=Caveat:wght@600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="fondo" aria-hidden="true"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+
+<header>
+  <h1 id="titulo"></h1>
+  <p><span class="latido">♥</span> <span id="sub"></span> <span class="latido">♥</span></p>
+</header>
+<div id="aviso" aria-live="polite"></div>
+<main class="grid" id="grid"></main>
+<footer id="pie"></footer>
+
+<div id="toast" role="alert"></div>
+
+<div id="modal" role="dialog" aria-modal="true" aria-label="Sorpresa del día">
+  <button class="cerrar" id="cerrar" aria-label="Cerrar">&times;</button>
+  <div class="contenido" id="contenido"></div>
+</div>
+
+<script src="contenido.js"></script>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,8 @@
+CALENDARIO DE ADVIENTO
+1. Edita SOLO contenido.js (nombres, textos, cupones, rutas de fotos).
+2. Las 9 fotos ya están en la carpeta fotos/ (1, 4, 6, 9, 12, 15, 18, 21 y 24).jpg.
+3. Prueba abriendo index.html con modoPrueba: true.
+4. Antes de subirlo, cambia modoPrueba a false en contenido.js.
+   Ahí mismo eliges fechaInicio y el tipo de desbloqueo ("fecha", "24h" o "ambos").
+5. GitHub Pages: sube TODO el contenido de esta carpeta a la raíz de un repo,
+   y activa Settings > Pages > Deploy from a branch (main, /root).
